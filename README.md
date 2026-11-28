@@ -27,5 +27,5 @@ I'm a **B.Sc. (Hons) Computer Science** undergraduate at **Keshav Mahavidyalaya,
 
 ## 📫 Contact
 
-- **Unmute Project Email**: `YOUR_UNMUTE_EMAIL@gmail.com` *(update with your Unmute Gmail)*
+- **Unmute Project Email**: `unmutelisten@gmail.com`
 - **GitHub**: [@anishpandey595](https://github.com/anishpandey595)
