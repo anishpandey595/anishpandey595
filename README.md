@@ -1,31 +1,26 @@
-# Hi, I'm Anish Kumar Pandey 👋
+### Hi, I'm Anish Kumar Pandey 👋
 
-I'm a **B.Sc. (Hons) Computer Science** undergraduate at **Keshav Mahavidyalaya, University of Delhi** (Delhi, India). I build privacy-respecting web experiences, edit short-form video content, and lead student society initiatives.
-
----
-
-## 🌱 Featured Project: [Unmute](https://github.com/anishpandey595/unmutelisten)
-
-**Unmute** is a ₹0, non-clinical, privacy-first peer-listening space for 18+ students and young professionals in India.
-
-- **Zero Trackers & Zero Cookies**: No analytics scripts, no third-party font CDNs, and no ad pixels.
-- **DPDP Act, 2023 Minimization**: Strict 4-checkbox consent gate before the booking calendar loads.
-- **Calm 3D + 2D Experience**: Ambient Three.js breathing orb (with 2D CSS fallback), visual-only waveform, 60-second 4-4-4-4 box breather, and Warm Light / Late Evening themes.
-- **Live Site**: [https://anishpandey595.github.io/unmutelisten/](https://anishpandey595.github.io/unmutelisten/)
-- **Source Code**: [https://github.com/anishpandey595/unmutelisten](https://github.com/anishpandey595/unmutelisten)
+B.Sc. (Hons) Computer Science student at the **University of Delhi**. I build web projects, experiment with interactive frontend & 3D/2D visuals, edit videos, and lead a college society with a creative team.
 
 ---
 
-## 🛠️ Skills & Focus Areas
+### 🚀 Projects
 
-- **Web Development**: HTML5, CSS3, Vanilla JavaScript, Three.js
-- **Tooling & Deployment**: Git, GitHub Pages, Vercel
-- **Creative & Media**: Video Editing, Reels/Shorts Production
-- **Campus & Community**: College Society Leadership
+| Project | What It Is | Tech |
+|---|---|---|
+| **[Unmute](https://github.com/anishpandey595/unmutelisten)** | Privacy-first, zero-tracker static web app for non-clinical peer listening | HTML, CSS, Vanilla JS, Three.js |
+| *More projects coming soon...* | Exploring web apps, creative tools & CS experiments | — |
 
 ---
 
-## 📫 Contact
+### 🛠 Skills & Tools
 
-- **Unmute Project Email**: `unmutelisten@gmail.com`
-- **GitHub**: [@anishpandey595](https://github.com/anishpandey595)
+- **Web Development:** HTML5, CSS3, JavaScript, Three.js, Git, GitHub Pages, Vercel
+- **Creative & Media:** Video Editing, Short-Form Content Production, Visual Design
+- **Campus & Leadership:** College Society Lead & Creative Team Management
+
+---
+
+### 📍 Based In
+
+Delhi, India — open to collaborating on web dev, open-source, and creative tech projects.
