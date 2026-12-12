@@ -1,6 +1,6 @@
 # Hi, I'm Anish Kumar Pandey
 
-**B.Sc. (Hons) Computer Science @ University of Delhi (2023–2027)** — New Delhi, India  
+** @ University of Delhi (2023–2027)** — New Delhi, India  
 Building **local-first AI systems**, **LLM/RAG evaluation pipelines**, **career & workflow automation**, **offline-first Flutter/Android apps**, **CPU-safe AI video pipelines**, and **native Windows utilities**.
 
 [![AskJimmy](https://img.shields.io/badge/AskJimmy-askjimmy.me-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://askjimmy.me)
