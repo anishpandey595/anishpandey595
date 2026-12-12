@@ -47,6 +47,6 @@ Building **local-first AI systems**, **LLM/RAG evaluation pipelines**, **career 
 
 ## Education, Experience & Leadership
 
-- **Education:** B.Sc. (Hons) Computer Science — Keshav Mahavidyalaya, University of Delhi (2023–2027)
+- **Education:** University of Delhi (2023–2027)
 - **Experience:** Former Video Editor Intern — DU Buddy (Nov 2023 – Feb 2024)
-- **Leadership:** Former President — NAKSH Fashion Society, Keshav Mahavidyalaya, University of Delhi (2025–2026)
+  
