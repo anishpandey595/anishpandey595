@@ -59,8 +59,8 @@ flowchart LR
   <tr>
     <td width="50%" valign="top">
       <strong>3. UPI &amp; Hinglish SLM Fine-Tuning (Qwen2.5-3B QLoRA)</strong><br />
-      <a href="https://github.com/anishpandey595/expenseflow-slm-finetune">GitHub Repository</a> · <kbd>155 pytest</kbd> <kbd>1,200/200 Dataset</kbd>
-      <p>PII-free Indian Bank/UPI SMS &amp; Hinglish voice dataset generator, strict Pydantic v2 JSON repairer, Kaggle T4 Unsloth 4-bit QLoRA + <code>q4_k_m</code> GGUF pipeline, and multi-model benchmark harness.</p>
+      <a href="https://huggingface.co/anish595/expenseflow-qwen2.5-3b-upi-hinglish">HuggingFace Model</a> · <a href="https://github.com/anishpandey595/expenseflow-slm-finetune">GitHub Repository</a> · <kbd>78.0% Exact (+61.5 pp)</kbd> <kbd>97.0% Amount</kbd> <kbd>155 pytest</kbd>
+      <p>PII-free Indian Bank/UPI SMS &amp; Hinglish voice dataset (1,200/200), Pydantic v2 JSON repairer, Unsloth 4-bit QLoRA + 1.93 GB <code>q4_k_m</code> GGUF &amp; Ollama <code>Modelfile</code> (85.83% Merchant F1, 100% JSON validity, $0/10K).</p>
       <code>Unsloth QLoRA</code> <code>Qwen2.5-3B</code> <code>GGUF</code> <code>Pydantic v2</code> <code>pytest</code>
     </td>
     <td width="50%" valign="top">
