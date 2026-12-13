@@ -6,6 +6,7 @@
 
 <br />
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-anishpandey595.github.io-0D1117?style=for-the-badge&logo=githubpages&logoColor=10B981)](https://anishpandey595.github.io)
 [![AskJimmy](https://img.shields.io/badge/AskJimmy-askjimmy.me-0D1117?style=for-the-badge&logo=googlechrome&logoColor=10B981)](https://askjimmy.me)
 [![ExpenseFlow AI](https://img.shields.io/badge/ExpenseFlow_AI-expenseflow.askjimmy.me-161B22?style=for-the-badge&logo=flutter&logoColor=10B981)](https://expenseflow.askjimmy.me)
 [![Hybrid RAG API](https://img.shields.io/badge/Hybrid_RAG_API-Render_Live-0D1117?style=for-the-badge&logo=fastapi&logoColor=10B981)](https://hybrid-abstention-rag.onrender.com)
@@ -33,7 +34,7 @@
 flowchart LR
     A["Deterministic Local Layer: Kotlin SMS Parser / Python Rules / faster-whisper"] --> B["Edge & Proxy Layer: Cloudflare Workers / Zero-Secret Drive Sync"]
     B --> C["AI & GPU Layer: Gemini / Groq / Kaggle Dual-T4 / Abstention RAG"]
-    C --> D["Verification Gate: 1,720+ Automated Tests & CI"]
+    C --> D["Verification Gate: 2,190+ Automated Tests & CI"]
 ```
 
 ---
@@ -43,30 +44,30 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>1. Career Autopilot Job Scraper</strong><br />
-      <a href="https://github.com/anishpandey595/career-autopilot-jobscraper">GitHub Repository</a> · <kbd>578 pytest</kbd> <kbd>8:00 AM Cron</kbd>
-      <p>End-to-end automated job discovery &amp; application cockpit with multi-source ATS/RSS radar, dual-mode 1-page ATS PDF renderer (Pydantic + Jinja2 + headless Edge), human-readable naming, two-way Google Drive/Sheets sync, Gmail Apps Script classifier, official LinkedIn drafter/publisher, Canva bridge, architecture mindmap &amp; guide PDF.</p>
-      <code>Python</code> <code>Pydantic</code> <code>Jinja2</code> <code>SQLite</code> <code>Apps Script</code> <code>PowerShell 5.1</code>
+      <strong>1. Hybrid Abstention RAG API</strong><br />
+      <a href="https://hybrid-abstention-rag.onrender.com">Live API</a> · <a href="https://hybrid-abstention-rag.onrender.com/docs">Swagger Docs</a> · <a href="https://github.com/anishpandey595/hybrid-abstention-rag">GitHub</a> · <kbd>162 pytest</kbd> <kbd>Docker CI</kbd>
+      <p>Production Dockerized FastAPI Hybrid RAG API combining BM25, FAISS/NumPy vector search, RRF reranking, and a Two-Layer Abstention Gate (0.0% hallucination rate &amp; 100.0% abstention F1 across 64 eval queries, 2.95 ms P50 latency).</p>
+      <code>FastAPI</code> <code>BM25</code> <code>FAISS</code> <code>Docker</code> <code>pytest</code>
     </td>
     <td width="50%" valign="top">
-      <strong>2. ExpenseFlow AI v2.3</strong><br />
-      <a href="https://expenseflow.askjimmy.me">Live Web App</a> · <kbd>1,149 Tests</kbd> <kbd>6h Watchdog</kbd>
-      <p>Offline-first Flutter &amp; Android personal finance app with deterministic Kotlin <code>NotificationListenerService</code> Indian bank/UPI SMS parser, 6h <code>WorkManager</code> watchdog, Hinglish voice expense logging, Cloudflare Worker proxy, Firebase Auth/Firestore, and zero-secret Google Drive sync across 969 Flutter + 180 Kotlin JUnit tests.</p>
-      <code>Flutter</code> <code>Dart</code> <code>Kotlin</code> <code>Firebase</code> <code>Cloudflare Workers</code>
+      <strong>2. LangGraph + Custom MCP Career Agent</strong><br />
+      <a href="https://github.com/anishpandey595/langgraph-mcp-career-agent">GitHub Repository</a> · <kbd>159 pytest</kbd> <kbd>5 MCP Tools</kbd> <kbd>Docker CI</kbd>
+      <p>Custom Python MCP JSON-RPC 2.0 server paired with a stateful LangGraph <code>StateGraph</code> featuring confidence routing, bounded retries, and human-in-the-loop (HITL) approval interrupts wrapped in FastAPI + interactive UI.</p>
+      <code>LangGraph</code> <code>MCP JSON-RPC</code> <code>FastAPI</code> <code>Docker</code> <code>pytest</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>3. AskJimmy + Kaggle T4 Backend</strong><br />
-      <a href="https://askjimmy.me">Live App</a> · <a href="https://github.com/anishpandey595/jimmy-website-chatbot">GitHub Repository</a> · <kbd>BYOK</kbd> <kbd>Dual-T4 GPU</kbd>
-      <p>Bring-Your-Own-Key multi-provider AI web assistant in React 19, TypeScript &amp; Vite on GitHub Pages, backed by a Cloudflare Worker proxy and remote Kaggle single/dual-T4 GPU inference servers (<code>jimmy-uncensored-gpu</code>), with strict client-side secret stripping on Google Drive backups.</p>
-      <code>React 19</code> <code>TypeScript</code> <code>Vite</code> <code>Cloudflare Workers</code> <code>Kaggle T4</code>
+      <strong>3. UPI &amp; Hinglish SLM Fine-Tuning (Qwen2.5-3B QLoRA)</strong><br />
+      <a href="https://github.com/anishpandey595/expenseflow-slm-finetune">GitHub Repository</a> · <kbd>155 pytest</kbd> <kbd>1,200/200 Dataset</kbd>
+      <p>PII-free Indian Bank/UPI SMS &amp; Hinglish voice dataset generator, strict Pydantic v2 JSON repairer, Kaggle T4 Unsloth 4-bit QLoRA + <code>q4_k_m</code> GGUF pipeline, and multi-model benchmark harness.</p>
+      <code>Unsloth QLoRA</code> <code>Qwen2.5-3B</code> <code>GGUF</code> <code>Pydantic v2</code> <code>pytest</code>
     </td>
     <td width="50%" valign="top">
-      <strong>4. Hybrid Abstention RAG &amp; StreamClips</strong><br />
-      <a href="https://hybrid-abstention-rag.onrender.com">Live API</a> · <a href="https://hybrid-abstention-rag.onrender.com/docs">Swagger Docs</a> · <a href="https://github.com/anishpandey595/hybrid-abstention-rag">GitHub Repository</a> · <kbd>162 pytest</kbd> <kbd>FastAPI + FAISS</kbd> <kbd>Docker CI</kbd>
-      <p>Production Dockerized FastAPI Hybrid RAG API combining BM25, FAISS/NumPy vector search, RRF reranking, and a Two-Layer Abstention Gate (0.0% hallucination rate &amp; 100.0% abstention F1 across 64 eval queries), alongside CPU-safe <code>libx264</code> long-form to 9:16 AI video clipping via <code>faster-whisper</code>, FFmpeg, Remotion &amp; HyperFrames.</p>
-      <code>FastAPI</code> <code>BM25</code> <code>FAISS</code> <code>Docker</code> <code>pytest</code> <code>faster-whisper</code>
+      <strong>4. ExpenseFlow AI v2.3 &amp; AskJimmy Ecosystem</strong><br />
+      <a href="https://expenseflow.askjimmy.me">ExpenseFlow Live</a> · <a href="https://askjimmy.me">AskJimmy Live</a> · <a href="https://github.com/anishpandey595/jimmy-website-chatbot">GitHub</a> · <kbd>1,149 Tests</kbd>
+      <p>Offline-first Flutter &amp; Android personal finance app (969 Flutter + 180 Kotlin JUnit tests, deterministic SMS parser, 6h <code>WorkManager</code> watchdog; core app source stays proprietary) &amp; BYOK React 19/Kaggle T4 AI assistant.</p>
+      <code>Flutter</code> <code>Kotlin</code> <code>React 19</code> <code>Cloudflare Workers</code> <code>Kaggle T4</code>
     </td>
   </tr>
 </table>
@@ -77,6 +78,8 @@ flowchart LR
 
 | System | Stack | Architecture & Capabilities | Link |
 |---|---|---|---|
+| **Career Autopilot Job Scraper** | `Python` `Pydantic` `SQLite` | ATS/RSS job radar, 1-page Edge ATS PDF engine, two-way Sheets/Drive sync, Gmail classifier &amp; 578 pytest cases | [GitHub](https://github.com/anishpandey595/career-autopilot-jobscraper) |
+| **Developer Portfolio** | `HTML5` `CSS3` `Vanilla JS` | Zero-bloat GitHub Pages portfolio showcasing live demos, architecture modals &amp; 2,190+ verified tests | [Live Site](https://anishpandey595.github.io) |
 | **QuickShot** | `C#` `.NET 4` `WinForms` | 1-click & <kbd>Alt</kbd>+<kbd>Q</kbd> system-tray Windows full-screen screenshot utility with instant clipboard copy & shutter feedback | [GitHub](https://github.com/anishpandey595/quick-shot) |
 | **RAM Guard** | `Python` `Win32 Tray` `Tkinter` | Offline GUI & Windows system-tray memory watchdog with configurable threshold alerts and 3-mode setup wizard | [GitHub](https://github.com/anishpandey595/ram-guard) |
 | **C: Drive Cleaner** | `Python 3` `PowerShell 5.1` | Deterministic Windows 10 C: Drive analyzer and reversible quarantine cleaner with NTFS junction, denylist & media guardrails | Local Utility |
