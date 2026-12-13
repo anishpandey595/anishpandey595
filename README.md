@@ -8,6 +8,7 @@
 
 [![AskJimmy](https://img.shields.io/badge/AskJimmy-askjimmy.me-0D1117?style=for-the-badge&logo=googlechrome&logoColor=10B981)](https://askjimmy.me)
 [![ExpenseFlow AI](https://img.shields.io/badge/ExpenseFlow_AI-expenseflow.askjimmy.me-161B22?style=for-the-badge&logo=flutter&logoColor=10B981)](https://expenseflow.askjimmy.me)
+[![Hybrid RAG API](https://img.shields.io/badge/Hybrid_RAG_API-Render_Live-0D1117?style=for-the-badge&logo=fastapi&logoColor=10B981)](https://hybrid-abstention-rag.onrender.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-anishpandey04-0D1117?style=for-the-badge&logo=linkedin&logoColor=F59E0B)](https://www.linkedin.com/in/anishpandey04)
 [![Email](https://img.shields.io/badge/Email-anishpandey595%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=F59E0B)](mailto:anishpandey595@gmail.com)
 
@@ -63,9 +64,9 @@ flowchart LR
     </td>
     <td width="50%" valign="top">
       <strong>4. Hybrid Abstention RAG &amp; StreamClips</strong><br />
-      <span>Research &amp; Media Pipelines</span> · <kbd>Abstention Eval</kbd> <kbd>CPU libx264</kbd>
-      <p>Two-layer abstention &amp; hallucination evaluation benchmark comparing standalone LLMs vs standard RAG vs confidence/grounding-checked abstention RAG on college helpdesk/timetable queries, paired with a CPU-safe <code>libx264</code> long-form to 9:16 vertical AI video clipping pipeline using <code>faster-whisper</code>, FFmpeg, Remotion, HyperFrames &amp; <code>freecut</code>.</p>
-      <code>Python</code> <code>RAG Eval</code> <code>faster-whisper</code> <code>FFmpeg</code> <code>Remotion</code> <code>HyperFrames</code>
+      <a href="https://hybrid-abstention-rag.onrender.com">Live API</a> · <a href="https://hybrid-abstention-rag.onrender.com/docs">Swagger Docs</a> · <a href="https://github.com/anishpandey595/hybrid-abstention-rag">GitHub Repository</a> · <kbd>162 pytest</kbd> <kbd>FastAPI + FAISS</kbd> <kbd>Docker CI</kbd>
+      <p>Production Dockerized FastAPI Hybrid RAG API combining BM25, FAISS/NumPy vector search, RRF reranking, and a Two-Layer Abstention Gate (0.0% hallucination rate &amp; 100.0% abstention F1 across 64 eval queries), alongside CPU-safe <code>libx264</code> long-form to 9:16 AI video clipping via <code>faster-whisper</code>, FFmpeg, Remotion &amp; HyperFrames.</p>
+      <code>FastAPI</code> <code>BM25</code> <code>FAISS</code> <code>Docker</code> <code>pytest</code> <code>faster-whisper</code>
     </td>
   </tr>
 </table>
@@ -92,9 +93,9 @@ flowchart LR
       <strong>Tech Stack</strong>
       <p>
         <strong>Languages:</strong> <code>Python</code> <code>Dart</code> <code>Kotlin</code> <code>TypeScript</code> <code>JavaScript</code> <code>C#</code> <code>SQL</code> <code>PowerShell 5.1</code><br />
-        <strong>AI &amp; LLMs:</strong> <code>Gemini API</code> <code>Groq</code> <code>NVIDIA NIM</code> <code>Kaggle T4 GPU</code> <code>Abstention RAG</code> <code>faster-whisper</code><br />
-        <strong>Mobile &amp; Web:</strong> <code>Flutter</code> <code>Android Services</code> <code>React 19</code> <code>Vite</code> <code>Firebase</code> <code>Cloudflare Workers</code> <code>GitHub Pages</code><br />
-        <strong>Cloud &amp; Automation:</strong> <code>Google Drive/Sheets API</code> <code>Apps Script</code> <code>Pydantic</code> <code>Jinja2</code> <code>SQLite</code> <code>pytest</code><br />
+        <strong>AI &amp; LLMs:</strong> <code>Gemini API</code> <code>Groq</code> <code>NVIDIA NIM</code> <code>Kaggle T4 GPU</code> <code>Abstention RAG</code> <code>FAISS</code> <code>BM25</code> <code>faster-whisper</code><br />
+        <strong>Mobile &amp; Web:</strong> <code>FastAPI</code> <code>Flutter</code> <code>Android Services</code> <code>React 19</code> <code>Vite</code> <code>Firebase</code> <code>Cloudflare Workers</code> <code>GitHub Pages</code><br />
+        <strong>Cloud &amp; Automation:</strong> <code>Docker</code> <code>GitHub Actions CI</code> <code>Google Drive/Sheets API</code> <code>Apps Script</code> <code>Pydantic</code> <code>SQLite</code> <code>pytest</code><br />
         <strong>Media &amp; Desktop:</strong> <code>FFmpeg libx264</code> <code>Remotion</code> <code>HyperFrames</code> <code>freecut</code> <code>DaVinci Resolve</code> <code>.NET 4</code>
       </p>
     </td>
