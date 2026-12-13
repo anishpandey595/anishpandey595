@@ -6,7 +6,7 @@
 
 <br />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-anishpandey595.github.io-0D1117?style=for-the-badge&logo=githubpages&logoColor=10B981)](https://anishpandey595.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-anish.askjimmy.me-0D1117?style=for-the-badge&logo=githubpages&logoColor=10B981)](https://anish.askjimmy.me)
 [![AskJimmy](https://img.shields.io/badge/AskJimmy-askjimmy.me-0D1117?style=for-the-badge&logo=googlechrome&logoColor=10B981)](https://askjimmy.me)
 [![ExpenseFlow AI](https://img.shields.io/badge/ExpenseFlow_AI-expenseflow.askjimmy.me-161B22?style=for-the-badge&logo=flutter&logoColor=10B981)](https://expenseflow.askjimmy.me)
 [![Hybrid RAG API](https://img.shields.io/badge/Hybrid_RAG_API-Render_Live-0D1117?style=for-the-badge&logo=fastapi&logoColor=10B981)](https://hybrid-abstention-rag.onrender.com)
@@ -79,7 +79,7 @@ flowchart LR
 | System | Stack | Architecture & Capabilities | Link |
 |---|---|---|---|
 | **Career Autopilot Job Scraper** | `Python` `Pydantic` `SQLite` | ATS/RSS job radar, 1-page Edge ATS PDF engine, two-way Sheets/Drive sync, Gmail classifier &amp; 578 pytest cases | [GitHub](https://github.com/anishpandey595/career-autopilot-jobscraper) |
-| **Developer Portfolio** | `HTML5` `CSS3` `Vanilla JS` | Zero-bloat GitHub Pages portfolio showcasing live demos, architecture modals &amp; 2,190+ verified tests | [Live Site](https://anishpandey595.github.io) |
+| **Developer Portfolio** | `HTML5` `CSS3` `Vanilla JS` | Zero-bloat GitHub Pages portfolio showcasing live demos, architecture modals &amp; 2,190+ verified tests | [Live Site](https://anish.askjimmy.me) |
 | **QuickShot** | `C#` `.NET 4` `WinForms` | 1-click & <kbd>Alt</kbd>+<kbd>Q</kbd> system-tray Windows full-screen screenshot utility with instant clipboard copy & shutter feedback | [GitHub](https://github.com/anishpandey595/quick-shot) |
 | **RAM Guard** | `Python` `Win32 Tray` `Tkinter` | Offline GUI & Windows system-tray memory watchdog with configurable threshold alerts and 3-mode setup wizard | [GitHub](https://github.com/anishpandey595/ram-guard) |
 | **C: Drive Cleaner** | `Python 3` `PowerShell 5.1` | Deterministic Windows 10 C: Drive analyzer and reversible quarantine cleaner with NTFS junction, denylist & media guardrails | Local Utility |
