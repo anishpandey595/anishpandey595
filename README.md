@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg" />
-  <img alt="Anish Kumar Pandey — Local-First Systems" src="./assets/masthead-light.svg" width="100%" />
+  <img alt="Anish Kumar Pandey — Local-First AI Systems" src="./assets/masthead-light.svg" width="100%" />
 </picture>
 
 <p align="center">
@@ -15,82 +15,82 @@
   <a href="mailto:anishpandey595@gmail.com">Email</a>
 </p>
 
----
+Most AI tools assume you want another monthly subscription, an always-online cloud box, and a cluttered dashboard. I prefer building software that starts on your own machine, respects 8 GB of RAM, and stays quiet until you actually need it.
 
-## How I Build
-
-- **Local-First & Honest** — Deterministic code handles what rules do best; cloud or GPU models step in only when they earn their latency.
-- **Visual Restraint** — Clear typography, calm surfaces, and interfaces that explain themselves without noise.
-- **Ship, Break, Refine** — Write automated checks, inspect real output, fix the rough edges, and keep the source readable.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-flow-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/systems-flow-light.svg" />
+  <img alt="Local-First Systems Architecture Map" src="./assets/systems-flow-light.svg" width="100%" />
+</picture>
 
 ---
 
 ## Selected Works
 
-### 01 · AskJimmy
-*Multi-Model AI Workspace · React 19, TypeScript, Cloudflare Workers, Dual-T4 GPU*
+### 01 · AskJimmy — Uncensored Multi-Model AI Workspace
+*React 19 · TypeScript · Cloudflare Workers · Kaggle Dual-T4 GPU*
 
-<p>
-  <img src="./assets/askjimmy-hero.png" width="100%" alt="AskJimmy Multi-Model AI Workspace" />
-</p>
+<img src="./assets/askjimmy-hero.png" width="100%" alt="AskJimmy Workspace" />
 
-A bring-your-own-key web workspace with clean markdown/math rendering, code export, a Cloudflare Worker API proxy, and an optional Kaggle Dual-T4 GPU backend. Built to keep prompts readable, keys isolated, and everyday debugging fast.
+Switching between providers usually means juggling tabs, losing chat history, or paying for wrappers that hide what is happening underneath. AskJimmy keeps everything in one clean bring-your-own-key interface—complete with fast math and code rendering, client-side PDF export, a thin Cloudflare Worker proxy, and an optional Dual-T4 GPU backend for open-weight models.
 
 <details>
-  <summary>View live walkthrough (GIF)</summary>
+  <summary>Watch walkthrough (GIF)</summary>
   <br />
-  <img src="./assets/askjimmy-demo.gif" width="100%" alt="AskJimmy Demo Walkthrough" />
+  <img src="./assets/askjimmy-demo.gif" width="100%" alt="AskJimmy Walkthrough" />
 </details>
 
-[Source](https://github.com/anishpandey595/jimmy-website-chatbot) &nbsp;·&nbsp; [Live App](https://askjimmy.me) &nbsp;·&nbsp; [Portfolio](https://anish.askjimmy.me)
+[Source](https://github.com/anishpandey595/jimmy-website-chatbot) &nbsp;·&nbsp; [Try Live at askjimmy.me](https://askjimmy.me)
 
 ---
 
-### 02 · ExpenseFlow AI
-*Voice-First Hinglish Expense Cockpit & Edge SLM · Flutter, Kotlin, Qwen2.5-3B QLoRA*
+### 02 · Mia Desktop — Bilingual Hindi & English Voice Companion
+*Python · PySide6 Fluent UI · Gemini Live · WebRTC AEC3 · Sherpa-ONNX*
 
-<p>
-  <img src="./assets/expenseflow-showcase-trio.png" width="100%" alt="ExpenseFlow AI Showcase Trio" />
-</p>
+<img src="./assets/mia-desktop-hero.png" width="100%" alt="Mia Desktop Studio and 2D Companion" />
 
-An offline-first personal finance app for Android combining deterministic Kotlin UPI/SMS notification parsing with natural Hinglish voice logging, editable multi-entry previews, and cycle budgets. The fine-tuned `Qwen2.5-3B-Instruct` extraction model (`q4_k_m` GGUF) is open for local testing with Ollama or `llama.cpp`.
-
-> Core app: Private Beta · Edge SLM & dataset pipeline: Public on GitHub & Hugging Face.
+Desktop assistants usually break the moment music is playing on your speakers or you switch casually between English and Hindi mid-sentence. Mia pairs system-wide WebRTC AEC3 echo cancellation with a local `"Hey Mia"` wake word, bidirectional Gemini Live voice, and guarded Windows UI automation that can open apps, write notes, and stop instantly on `Esc`.
 
 <details>
-  <summary>View live walkthrough (GIF)</summary>
+  <summary>Watch bilingual voice & Notepad control walkthrough (captioned GIF)</summary>
   <br />
-  <img src="./assets/expenseflow-demo.gif" width="100%" alt="ExpenseFlow AI Voice-to-Ledger Demo" />
+  <img src="./assets/mia-desktop-demo.gif" width="100%" alt="Mia Desktop Bilingual Demo" />
 </details>
 
-[Public SLM Repo](https://github.com/anishpandey595/expenseflow-slm-finetune) &nbsp;·&nbsp; [Hugging Face Model](https://huggingface.co/anish595/expenseflow-qwen2.5-3b-upi-hinglish) &nbsp;·&nbsp; [Live Preview](https://expenseflow.askjimmy.me)
+[Source & Releases](https://github.com/anishpandey595/mia-desktop)
 
 ---
 
-### 03 · Hybrid Abstention RAG
-*Grounded Q&A Engine · FastAPI, BM25, FAISS / NumPy, Docker*
+### 03 · ExpenseFlow AI & Edge SLM — Voice-First Personal Finance
+*Flutter · Kotlin · Qwen2.5-3B QLoRA (`q4_k_m` GGUF)*
+
+<img src="./assets/expenseflow-showcase-trio.png" width="100%" alt="ExpenseFlow AI Showcase" />
+
+Manual expense trackers die after three days because typing every ₹20 chai or UPI debit feels like homework. ExpenseFlow parses Indian bank notifications locally in Kotlin and lets you log expenses naturally in Hinglish (`"metro 200 aur chai 20"`) with an editable preview before anything hits your ledger. While the mobile app stays in private beta, the fine-tuned `Qwen2.5-3B` extraction model and dataset pipeline are open to run locally via Ollama or `llama.cpp`.
+
+<details>
+  <summary>Watch voice-to-ledger walkthrough (GIF)</summary>
+  <br />
+  <img src="./assets/expenseflow-demo.gif" width="100%" alt="ExpenseFlow Voice-to-Ledger Demo" />
+</details>
+
+[Public SLM Repo](https://github.com/anishpandey595/expenseflow-slm-finetune) &nbsp;·&nbsp; [Hugging Face Model](https://huggingface.co/anish595/expenseflow-qwen2.5-3b-upi-hinglish) &nbsp;·&nbsp; [App Preview](https://expenseflow.askjimmy.me)
+
+---
+
+### 04 · Hybrid Abstention RAG — Citation-Grounded Q&A Engine
+*FastAPI · BM25 · FAISS / NumPy · Docker*
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/hybrid-rag-01-grounded-query.png" width="100%" alt="Grounded citation query" /></td>
-    <td width="50%"><img src="./assets/hybrid-rag-03-abstention-gate.png" width="100%" alt="Abstention gate refusing unsupported query" /></td>
+    <td width="50%"><img src="./assets/hybrid-rag-01-grounded-query.png" width="100%" alt="Grounded Citation Query" /></td>
+    <td width="50%"><img src="./assets/hybrid-rag-03-abstention-gate.png" width="100%" alt="Abstention Gate Refusing Unsupported Query" /></td>
   </tr>
 </table>
 
-A retrieval-augmented Q&A service built around one rule: cite sources when the documents actually support an answer, and abstain cleanly instead of guessing when they do not. Pairs BM25 lexical search with dense vector scoring, Reciprocal Rank Fusion, a two-layer abstention gate, and zero-key extractive synthesis out of the box.
+Standard RAG demos look great until someone asks a question that isn't in the documents—and the model cheerfully invents a plausible answer. This engine combines BM25 lexical matching with dense vectors and a two-layer abstention gate so it cites exact passages when evidence is solid, blocks prompt injections, and refuses cleanly when the answer simply isn't there.
 
-[Source](https://github.com/anishpandey595/hybrid-abstention-rag) &nbsp;·&nbsp; [Live API (Render free tier)](https://hybrid-abstention-rag.onrender.com)
-
----
-
-### 04 · Release 04
-*In Production · Upcoming Local-First AI System*
-
-<p>
-  <img src="./assets/project4-coming-soon.png" width="100%" alt="Release 04 Coming Soon" />
-</p>
-
-Currently in active engineering. Source code, benchmarks, and a full demo will publish here once verified.
+[Source](https://github.com/anishpandey595/hybrid-abstention-rag) &nbsp;·&nbsp; [Live Demo (Render Free Tier)](https://hybrid-abstention-rag.onrender.com)
 
 ---
 
@@ -99,38 +99,26 @@ Currently in active engineering. Source code, benchmarks, and a full demo will p
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/anishpandey595/career-autopilot-jobscraper">Career Autopilot</a></strong><br />
-      <sub>Python · SQLite · Apps Script</sub><br />
-      Local-first job radar, 1-page ATS PDF generator, Google Drive/Sheets sync, and Gmail status tracker.
+      <strong><a href="https://github.com/anishpandey595/langgraph-mcp-career-agent">LangGraph + MCP Career Agent</a></strong><br />
+      <sub>LangGraph · Custom MCP JSON-RPC · FastAPI</sub><br />
+      Stateful multi-agent ATS workflow with confidence routing, human approval interrupts, and a 5-tool MCP server that runs zero-key on CPU.
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/anishpandey595/langgraph-mcp-career-agent">LangGraph + MCP Career Agent</a></strong><br />
-      <sub>LangGraph · MCP JSON-RPC · FastAPI</sub><br />
-      Stateful multi-agent ATS workflow with confidence routing, human approval interrupts, and a custom 5-tool MCP server.
+      <strong><a href="https://github.com/anishpandey595/career-autopilot-jobscraper">Career Autopilot</a></strong><br />
+      <sub>Python · SQLite · Google Apps Script</sub><br />
+      Local-first job radar, single-page ATS PDF generator, two-way Sheets/Drive sync, and Gmail reply tracking tuned for 8 GB RAM laptops.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/anishpandey595/mia-desktop">Mia Desktop</a></strong><br />
-      <sub>Python · PySide6 · Gemini Live</sub><br />
-      Windows 2D desktop companion with bidirectional voice, WebRTC echo cancellation, and guarded UI automation.
-    </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/anishpandey595/quick-shot">QuickShot</a></strong><br />
       <sub>C# · .NET Framework 4 · WinForms</sub><br />
-      Instant 1-click and <code>Alt+Q</code> Windows screenshot utility with clipboard copy and zero background bloat.
+      A ~32 KB native Windows screenshot tool: one click or <code>Alt+Q</code> copies to clipboard and saves a crisp PNG with zero background bloat.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/anishpandey595/ram-guard">RAM Guard</a></strong><br />
-      <sub>Python · Win32 Tray · Tkinter</sub><br />
-      Offline memory watchdog with threshold alerts and a 3-mode setup wizard for low-memory laptops.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/anishpandey595/jimmy-ai-assistant">Jimmy AI Assistant</a></strong><br />
-      <sub>Python · OpenCV · Vosk</sub><br />
-      Earlier modular voice assistant exploring offline speech recognition and OpenCV face verification.
+      <sub>Python · Windows Tray · Tkinter</sub><br />
+      Offline Windows memory watchdog with a 3-mode setup wizard that trims idle launchers while protecting your editors and browsers.
     </td>
   </tr>
 </table>
@@ -144,5 +132,5 @@ Currently in active engineering. Source code, benchmarks, and a full demo will p
   <a href="mailto:anishpandey595@gmail.com">Email</a>
 </p>
 <p align="center">
-  <sub>Designed with restraint. Maintained by hand.</sub>
+  <sub>Designed with restraint. Built to run on real hardware.</sub>
 </p>
