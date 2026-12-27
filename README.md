@@ -7,15 +7,13 @@
 </picture>
 
 <p align="center">
-  <a href="https://anish.askjimmy.me">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://askjimmy.me">AskJimmy</a> &nbsp;·&nbsp;
-  <a href="https://expenseflow.askjimmy.me">ExpenseFlow</a> &nbsp;·&nbsp;
-  <a href="https://huggingface.co/anish595/expenseflow-qwen2.5-3b-upi-hinglish">Hugging Face</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/anishpandey04">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:anishpandey595@gmail.com">Email</a>
+  <a href="https://anish.askjimmy.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-portfolio-light.svg" /><img alt="Portfolio" src="./assets/nav-portfolio-light.svg" height="32" /></picture></a>&nbsp;&nbsp;
+  <a href="https://askjimmy.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-askjimmy-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-askjimmy-light.svg" /><img alt="AskJimmy" src="./assets/nav-askjimmy-light.svg" height="32" /></picture></a>&nbsp;&nbsp;
+  <a href="https://expenseflow.askjimmy.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-expenseflow-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-expenseflow-light.svg" /><img alt="ExpenseFlow" src="./assets/nav-expenseflow-light.svg" height="32" /></picture></a>&nbsp;&nbsp;
+  <a href="https://huggingface.co/anish595/expenseflow-qwen2.5-3b-upi-hinglish"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-huggingface-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-huggingface-light.svg" /><img alt="Hugging Face" src="./assets/nav-huggingface-light.svg" height="32" /></picture></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/anishpandey04"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/nav-linkedin-light.svg" height="32" /></picture></a>&nbsp;&nbsp;
+  <a href="mailto:anishpandey595@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-email-light.svg" /><img alt="Email" src="./assets/nav-email-light.svg" height="32" /></picture></a>
 </p>
-
-Most AI tools assume you want another monthly subscription, an always-online cloud box, and a cluttered dashboard. I prefer building software that starts on your own machine, respects 8 GB of RAM, and stays quiet until you actually need it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/systems-flow-dark.svg" />
