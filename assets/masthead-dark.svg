@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-label="Anish Kumar Pandey — Local-First Systems">
+  <title>Anish Kumar Pandey — Local-First Systems</title>
+  <rect x="0" y="0" width="1200" height="160" fill="#0D1117" />
+  <rect x="10" y="10" width="1180" height="140" fill="#121212" stroke="#2E2C29" stroke-width="1" />
+  <!-- Subtle editorial corner ticks -->
+  <path d="M10 22 L10 10 L22 10" fill="none" stroke="#C6B69C" stroke-width="1.2" />
+  <path d="M1178 10 L1190 10 L1190 22" fill="none" stroke="#C6B69C" stroke-width="1.2" />
+  <path d="M10 138 L10 150 L22 150" fill="none" stroke="#C6B69C" stroke-width="1.2" />
+  <path d="M1178 150 L1190 150 L1190 138" fill="none" stroke="#C6B69C" stroke-width="1.2" />
+  <!-- Monospace eyebrow -->
+  <text x="52" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2.4" fill="#A8A298">ISSUE NO. 01  ·  NEW DELHI  ·  LOCAL-FIRST SYSTEMS</text>
+  <!-- Editorial rule -->
+  <line x1="52" y1="58" x2="1148" y2="58" stroke="#2E2C29" stroke-width="1" />
+  <!-- Georgia serif headline -->
+  <text x="52" y="104" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="40" font-weight="400" letter-spacing="-0.4" fill="#EAE6DF">Anish Kumar Pandey</text>
+  <!-- Accent underline mark -->
+  <line x1="52" y1="115" x2="104" y2="115" stroke="#C6B69C" stroke-width="1.5" />
+  <!-- Crisp subtitle -->
+  <text x="52" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#A8A298">Product-minded builder crafting offline-ready AI tools, focused interfaces, and practical automation.</text>
+  <!-- Right edition stamp -->
+  <text x="1148" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2" fill="#767169">2026</text>
+</svg>
