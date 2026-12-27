@@ -1,44 +1,172 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Anish Kumar Pandey — Local-First AI Systems">
   <title>Anish Kumar Pandey — Local-First AI Systems</title>
+  <defs>
+    <linearGradient id="sheenGrad-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8A6D3B" stop-opacity="0" />
+      <stop offset="28%" stop-color="#8A6D3B" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#D8B36A" stop-opacity="0.82" />
+      <stop offset="72%" stop-color="#8A6D3B" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#8A6D3B" stop-opacity="0" />
+    </linearGradient>
+    <mask id="nameMask-light" maskUnits="userSpaceOnUse" x="0" y="0" width="760" height="200">
+      <rect x="0" y="0" width="760" height="200" fill="#000000" />
+      <text x="52" y="114" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="44" font-weight="400" letter-spacing="0.4" fill="#FFFFFF">Anish Kumar Pandey</text>
+    </mask>
+  </defs>
   <style>
-    @keyframes drawLine {
-      from { stroke-dashoffset: 1120; }
-      to { stroke-dashoffset: 0; }
-    }
     @keyframes pulseDot {
       0%, 100% { opacity: 1; }
+      50% { opacity: 0.42; }
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(0.8); opacity: 0.85; }
+      70% { transform: scale(2.4); opacity: 0; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes cornerShimmerA {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.42; }
+    }
+    @keyframes cornerShimmerB {
+      0%, 100% { opacity: 0.42; }
+      50% { opacity: 1; }
+    }
+    @keyframes nameSheen {
+      0% { transform: translateX(-180px); }
+      62% { transform: translateX(620px); }
+      100% { transform: translateX(620px); }
+    }
+    @keyframes ruleBead {
+      from { stroke-dashoffset: 520; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes topBead {
+      from { stroke-dashoffset: 1200; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes flowSignal {
+      from { stroke-dashoffset: 36; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes nodeBlink {
+      0%, 100% { opacity: 0.95; }
       50% { opacity: 0.35; }
     }
-    @keyframes cornerGlow {
-      0%, 100% { opacity: 0.95; }
-      50% { opacity: 0.5; }
-    }
-    .rule-anim {
-      stroke-dasharray: 1120;
-      stroke-dashoffset: 0;
-      animation: drawLine 1.6s ease-out 1;
-    }
-    .live-dot {
-      animation: pulseDot 2.8s ease-in-out infinite;
-    }
-    .tick {
-      animation: cornerGlow 4.2s ease-in-out infinite;
-    }
+    .live-dot { animation: pulseDot 2.6s ease-in-out infinite; }
+    .live-ring { transform-origin: 0px 0px; animation: pulseRing 2.6s ease-out infinite; }
+    .tick-a { animation: cornerShimmerA 4s ease-in-out infinite; }
+    .tick-b { animation: cornerShimmerB 4s ease-in-out infinite; }
+    .sheen-sweep { animation: nameSheen 4.8s ease-in-out infinite; }
+    .rule-bead { stroke-dasharray: 84 436; animation: ruleBead 3.6s linear infinite; }
+    .top-bead { stroke-dasharray: 96 1104; animation: topBead 5.6s linear infinite; }
+    .sig-line { stroke-dasharray: 5 7; animation: flowSignal 1.7s linear infinite; }
+    .sig-line-rev { stroke-dasharray: 5 7; animation: flowSignal 2.0s linear infinite reverse; }
+    .ring-outer { transform-origin: 0px 0px; animation: spinCW 24s linear infinite; }
+    .ring-inner { transform-origin: 0px 0px; animation: spinCCW 18s linear infinite; }
+    .node-dot-a { animation: nodeBlink 2.8s ease-in-out infinite; }
+    .node-dot-b { animation: nodeBlink 2.8s ease-in-out 0.9s infinite; }
+    .node-dot-c { animation: nodeBlink 2.8s ease-in-out 1.8s infinite; }
   </style>
+
+  <!-- Outer Editorial Frame -->
   <rect x="0" y="0" width="1200" height="200" fill="#F7F5F0" />
   <rect x="12" y="12" width="1176" height="176" fill="#F7F5F0" stroke="#D6D1C7" stroke-width="1" />
-  <g class="tick" fill="none" stroke="#8A6D3B" stroke-width="1.4">
-    <path d="M12 28 L12 12 L28 12" />
-    <path d="M1172 12 L1188 12 L1188 28" />
-    <path d="M12 172 L12 188 L28 188" />
-    <path d="M1172 188 L1188 188 L1188 172" />
+
+  <!-- Corner Registration Ticks (Alternating Subtle Shimmer) -->
+  <g fill="none" stroke="#8A6D3B" stroke-width="1.4">
+    <path d="M12 28 L12 12 L28 12" class="tick-a" />
+    <path d="M1172 12 L1188 12 L1188 28" class="tick-b" />
+    <path d="M12 172 L12 188 L28 188" class="tick-b" />
+    <path d="M1172 188 L1188 188 L1188 172" class="tick-a" />
   </g>
-  <circle cx="56" cy="44" r="4" fill="#15803D" class="live-dot" />
+
+  <!-- Top Micro-Header -->
+  <g transform="translate(56, 44)">
+    <circle cx="0" cy="0" r="4" fill="none" stroke="#15803D" stroke-width="1.2" class="live-ring" />
+    <circle cx="0" cy="0" r="3.8" fill="#15803D" class="live-dot" />
+  </g>
   <text x="70" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2.2" fill="#5C5852">BUILDING LOCAL-FIRST AI SYSTEMS  ·  NEW DELHI</text>
-  <text x="1144" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2" fill="#78736A">EDITION 2026</text>
-  <line x1="52" y1="64" x2="1148" y2="64" stroke="#D6D1C7" stroke-width="1" class="rule-anim" />
-  <text x="52" y="116" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="44" font-weight="400" letter-spacing="-0.5" fill="#141413">Anish Kumar Pandey</text>
-  <line x1="52" y1="130" x2="112" y2="130" stroke="#8A6D3B" stroke-width="1.8" />
-  <text x="52" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#5C5852">I build fast, local-first AI tools, voice companions, and uncluttered interfaces —</text>
-  <text x="52" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#78736A">software that runs on real hardware without subscriptions.</text>
+  <text x="1146" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2" fill="#78736A">EDITION 2026</text>
+
+  <!-- Top Hairline Rule with Gliding Packet -->
+  <line x1="52" y1="64" x2="1148" y2="64" stroke="#D6D1C7" stroke-width="1" />
+  <line x1="52" y1="64" x2="1148" y2="64" stroke="#8A6D3B" stroke-width="1.3" opacity="0.7" class="top-bead" />
+
+  <!-- Centerpiece Animated Name (Crisp Base + Masked Warm-Gold Sheen Sweep) -->
+  <text x="52" y="114" font-family="Georgia, Cambria, 'Times New Roman', serif" font-size="44" font-weight="400" letter-spacing="0.4" fill="#141413">Anish Kumar Pandey</text>
+  <g mask="url(#nameMask-light)">
+    <g class="sheen-sweep">
+      <rect x="0" y="66" width="140" height="62" fill="url(#sheenGrad-light)" transform="skewX(-22)" />
+    </g>
+  </g>
+
+  <!-- Animated Editorial Underline -->
+  <line x1="52" y1="128" x2="488" y2="128" stroke="#C2BCB0" stroke-width="1" />
+  <line x1="52" y1="128" x2="118" y2="128" stroke="#8A6D3B" stroke-width="1.8" />
+  <line x1="52" y1="128" x2="488" y2="128" stroke="#8A6D3B" stroke-width="1.8" class="rule-bead" />
+
+  <!-- Subtitle -->
+  <text x="52" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#5C5852">I build fast, local-first AI tools, voice companions, and uncluttered interfaces —</text>
+  <text x="52" y="173" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#78736A">software that runs on real hardware without subscriptions.</text>
+
+  <!-- Subtle Vertical Editorial Divider -->
+  <line x1="744" y1="78" x2="744" y2="174" stroke="#D6D1C7" stroke-width="1" />
+
+  <!-- Right-Side Architectural Signal Diagram (Echoing SYSTEMS MAP) -->
+  <!-- Telemetry Nodes: LOCAL (left), VOICE (top-right), EDGE (bottom-right) -->
+  <g>
+    <!-- Animated dashed connectors into center reticle (962, 126) -->
+    <line x1="854" y1="126" x2="914" y2="126" stroke="#8A6D3B" stroke-width="1.3" class="sig-line" />
+    <polyline points="1008,108 1026,95 1064,95" fill="none" stroke="#8A6D3B" stroke-width="1.3" class="sig-line-rev" />
+    <polyline points="1008,144 1026,157 1064,157" fill="none" stroke="#8A6D3B" stroke-width="1.3" class="sig-line" />
+
+    <!-- LOCAL Pill -->
+    <rect x="776" y="112" width="78" height="28" rx="5" fill="#EFECE5" stroke="#C2BCB0" stroke-width="1" />
+    <circle cx="790" cy="126" r="2.8" fill="#15803D" class="node-dot-a" />
+    <text x="800" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#3A3733">LOCAL</text>
+
+    <!-- VOICE Pill -->
+    <rect x="1064" y="81" width="82" height="28" rx="5" fill="#EFECE5" stroke="#C2BCB0" stroke-width="1" />
+    <circle cx="1078" cy="95" r="2.8" fill="#8A6D3B" class="node-dot-b" />
+    <text x="1088" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#3A3733">VOICE</text>
+
+    <!-- EDGE Pill -->
+    <rect x="1064" y="143" width="82" height="28" rx="5" fill="#EFECE5" stroke="#C2BCB0" stroke-width="1" />
+    <circle cx="1078" cy="157" r="2.8" fill="#8A6D3B" class="node-dot-c" />
+    <text x="1088" y="161" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#3A3733">EDGE</text>
+
+    <!-- Concentric Orbital Reticle -->
+    <g transform="translate(962, 126)">
+      <!-- Subtle drafting crosshairs -->
+      <line x1="-50" y1="0" x2="50" y2="0" stroke="#D6D1C7" stroke-width="0.9" />
+      <line x1="0" y1="-50" x2="0" y2="50" stroke="#D6D1C7" stroke-width="0.9" />
+
+      <!-- Outer static hairline -->
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#C2BCB0" stroke-width="0.9" />
+
+      <!-- Slow rotating outer tick ring (24s CW) -->
+      <g class="ring-outer">
+        <circle cx="0" cy="0" r="37" fill="none" stroke="#8A6D3B" stroke-width="1.2" stroke-dasharray="3 11.5" opacity="0.85" />
+        <circle cx="37" cy="0" r="2.4" fill="#8A6D3B" />
+      </g>
+
+      <!-- Counter-rotating inner precision arc (18s CCW) -->
+      <g class="ring-inner">
+        <circle cx="0" cy="0" r="25" fill="none" stroke="#C2BCB0" stroke-width="1" stroke-dasharray="28 18 8 14" />
+        <circle cx="-25" cy="0" r="2.2" fill="#15803D" />
+      </g>
+
+      <!-- Breathing Center Core -->
+      <circle cx="0" cy="0" r="9" fill="#EFECE5" stroke="#8A6D3B" stroke-width="1.2" />
+      <circle cx="0" cy="0" r="3.4" fill="#15803D" class="live-dot" />
+    </g>
+  </g>
 </svg>
