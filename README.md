@@ -64,7 +64,7 @@ Desktop assistants usually break the moment music is playing on your speakers or
 
 <img src="./assets/expenseflow-showcase-trio.png" width="100%" alt="ExpenseFlow AI Showcase" />
 
-Manual expense trackers die after three days because typing every ₹20 chai or UPI debit feels like homework. ExpenseFlow parses Indian bank notifications locally in Kotlin and lets you log expenses naturally in Hinglish (`"metro 200 aur chai 20"`) with an editable preview before anything hits your ledger. While the mobile app stays in private beta, the fine-tuned `Qwen2.5-3B` extraction model and dataset pipeline are open to run locally via Ollama or `llama.cpp`.
+Manual expense trackers die after three days because typing every ₹20 chai or UPI debit feels like homework. ExpenseFlow parses bank/UPI notifications locally in Kotlin and lets you log expenses naturally in Hinglish (`"metro 200 aur chai 20"`) with an editable preview before anything hits your ledger. While the mobile app stays in private beta, the fine-tuned `Qwen2.5-3B` extraction model and dataset pipeline are open to run locally via Ollama or `llama.cpp`.
 
 <details>
   <summary>Watch voice-to-ledger walkthrough (GIF)</summary>
@@ -104,7 +104,7 @@ Standard RAG demos look great until someone asks a question that isn't in the do
     <td width="50%" valign="top">
       <strong><a href="https://github.com/anishpandey595/career-autopilot-jobscraper">Career Autopilot</a></strong><br />
       <sub>Python · SQLite · Google Apps Script</sub><br />
-      Local-first job radar, single-page ATS PDF generator, two-way Sheets/Drive sync, and Gmail reply tracking tuned for 8 GB RAM laptops.
+      Local-first job radar, single-page ATS PDF generator, two-way Sheets/Drive sync, and Gmail reply tracking tuned for everyday consumer laptops.
     </td>
   </tr>
   <tr>
